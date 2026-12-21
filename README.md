@@ -2,7 +2,7 @@
 **Predicting False Positives to Reduce Alert Fatigue**
 
 ## Project Overview
-Security Operations Centers (SOCs) are plagued by alert fatigue. This project provides a production-ready solution to triage high volumes of security incidents using the Microsoft GUIDE dataset.
+Security Operations Centers (SOCs) are plagued by alert fatigue. This project provides a solution to triage high volumes of security incidents using the Microsoft GUIDE dataset.
 
 Instead of just a static notebook, this repository features a deployed Machine Learning API that classifies alerts into three categories:
 
